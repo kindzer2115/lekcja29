@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">lekcja29</string>
+
+    <string-array name="names_array">
+        <item>Anna</item>
+        <item>Bartek</item>
+        <item>Cezary</item>
+        <item>Dorota</item>
+        <item>Ewa</item>
+        <item>Filip</item>
+        <item>Grażyna</item>
+        <item>Hanna</item>
+        <item>Igor</item>
+        <item>Jan</item>
+        <item>Katarzyna</item>
+        <item>Łukasz</item>
+        <item>Marek</item>
+        <item>Natalia</item>
+        <item>Oskar</item>
+    </string-array>
+</resources>
